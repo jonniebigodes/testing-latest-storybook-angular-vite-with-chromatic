@@ -66,6 +66,22 @@
         },
         "test": {
           "builder": "@angular/build:unit-test"
+        },
+        "storybook": {
+          "builder": "@storybook/angular-vite:start-storybook",
+          "options": {
+            "configDir": ".storybook",
+            "browserTarget": "testing_latest_storybook_angular_vite_with_chromatic:build",
+            "port": 6006
+          }
+        },
+        "build-storybook": {
+          "builder": "@storybook/angular-vite:build-storybook",
+          "options": {
+            "configDir": ".storybook",
+            "browserTarget": "testing_latest_storybook_angular_vite_with_chromatic:build",
+            "outputDir": "storybook-static"
+          }
         }
       }
     }
