@@ -8,7 +8,10 @@
     "watch": "ng build --watch --configuration development",
     "test": "ng test",
     "storybook": "ng run testing_latest_storybook_angular_vite_with_chromatic:storybook",
-    "build-storybook": "ng run testing_latest_storybook_angular_vite_with_chromatic:build-storybook"
+    "build-storybook": "ng run testing_latest_storybook_angular_vite_with_chromatic:build-storybook",
+    "chromatic": "chromatic --project-token=chpt_936ae26910694d2 --exit-zero-on-changes",
+    "chromatic:turbosnap": "chromatic --project-token=chpt_936ae26910694d2 --only-changed --exit-zero-on-changes",
+    "chromatic:turbosnap_implicit_dir": "chromatic --project-token=chpt_936ae26910694d2 --only-changed --exit-zero-on-changes -d storybook-static"
   },
   "private": true,
   "packageManager": "npm@11.6.2",
