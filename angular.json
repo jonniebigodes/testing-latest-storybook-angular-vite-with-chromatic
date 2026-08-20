@@ -24,9 +24,7 @@
                 "input": "public"
               }
             ],
-            "styles": [
-              "src/styles.css"
-            ]
+            "styles": ["src/styles.css"]
           },
           "configurations": {
             "production": {
@@ -80,7 +78,8 @@
           "options": {
             "configDir": ".storybook",
             "browserTarget": "testing_latest_storybook_angular_vite_with_chromatic:build",
-            "outputDir": "storybook-static"
+            "outputDir": "storybook-static",
+            "statsJson": true
           }
         }
       }
